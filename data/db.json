@@ -21,7 +21,7 @@
     "collegeDetails": "The college offers programmes across commerce, management and technology, and encourages participation in cultural festivals, sports, seminars, industrial visits and NSS activities. It is affiliated with the University of Mumbai for its degree programmes.",
     "collegeAddress": "Plot No. 3, 4, 5, Sector 2, Sanpada (W), Behind Sanpada Railway Station, Navi Mumbai – 400705",
     "collegeWebsite": "https://scct.edu.in/",
-    "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbz_GBbR3lluZLTDRTnk43EOTnWA8Io9saDi5dSn2Z70aXb0TFCI7fouo-Q5pQbBCZaskg/exec",
+    "sheetWebhookUrl": "https://script.google.com/macros/s/AKfycbxewuAEj7HJvS1imvnjxon28NoQSMo24_wXxtX-fS7sn3WfasBEMTuRgsKOsvgaYNZhsQ/exec",
     "sheetWebhookToken": "91f8c54a75aa5e0ff688f9e0835390c2b9399ab4f457d6ca4157454669b04b41"
   },
   "events": [
@@ -41,6 +41,22 @@
       "paymentUrl": "",
       "formFields": "1 members name*",
       "id": "item-1796784339849-qz88r"
+    },
+    {
+      "title": "apex",
+      "category": "game",
+      "day": "Day 1",
+      "date": "11-8-2026",
+      "time": "9:00AM",
+      "venue": "dsf",
+      "contact": "5485858589",
+      "description": "drtdytv drdrd ttty ",
+      "rules": "qwersfdsfttdrtdrdty\njhjbkj\n\n\nn  bbnbvjbvjb ",
+      "image": "",
+      "paymentType": "Paid",
+      "price": 1,
+      "formFields": "1 Member Name*",
+      "id": "item-1796809472469-z99ix"
     }
   ],
   "members": [],
